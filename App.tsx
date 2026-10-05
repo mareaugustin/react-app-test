@@ -1,24 +1,28 @@
-// import * as React from 'react';
-// import { View, Text, SafeAreaView, ScrollView } from 'react-native';
+import  React from 'react';
+import Exo8 from './src/tests/exo8';
+import Exo9 from './src/tests/exo9';
+import { View, Text, SafeAreaView, ScrollView } from 'react-native';
+import Exo10 from './src/tests/Exo9';
 // import { NavigationContainer } from '@react-navigation/native';
 // import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
-// // Écrans fictifs
+// Écrans fictifs
 // function HomeScreen() { return <Text>Accueil</Text>; }
 // function DetailsScreen() { return <Text>Détails</Text>; }
 
 // const Stack = createNativeStackNavigator();
 
-// export default function App() {
-//   return (
-//     <NavigationContainer>
-//       <Stack.Navigator>
-//         <Stack.Screen name="Home" component={HomeScreen} />
-//         <Stack.Screen name="Details" component={DetailsScreen} />
-//       </Stack.Navigator>
-//     </NavigationContainer>
-//   );
-// }
+export default function App() {
+  return (
+    // <NavigationContainer>
+    //   <Stack.Navigator>
+    //     <Stack.Screen name="Home" component={HomeScreen} />
+    //     <Stack.Screen name="Details" component={DetailsScreen} />
+    //   </Stack.Navigator>
+    // </NavigationContainer>
+    <Exo10 />
+  );
+}
 
 
 
@@ -384,32 +388,32 @@
 
 
 
-import { createDrawerNavigator } from '@react-navigation/drawer';
-import { NavigationContainer } from '@react-navigation/native';
-import { SafeAreaView, Text, Button, View, Alert } from 'react-native';
+// import { createDrawerNavigator } from '@react-navigation/drawer';
+// import { NavigationContainer } from '@react-navigation/native';
+// import { SafeAreaView, Text, Button, View, Alert } from 'react-native';
 
-const Drawer = createDrawerNavigator();
+// const Drawer = createDrawerNavigator();
 
-export default function App() {
+// export default function App() {
 
-    function HomeScreen() {
-        return <Text>Accueil</Text>;
-    }
+//     function HomeScreen() {
+//         return <Text>Accueil</Text>;
+//     }
 
-    function ProfileScreen() {
-        return <Text>Profil</Text>;
-    }
+//     function ProfileScreen() {
+//         return <Text>Profil</Text>;
+//     }
 
 
-  return (
-    <NavigationContainer>
-      <Drawer.Navigator>
-        <Drawer.Screen name="Accueil" component={HomeScreen} />
-        <Drawer.Screen name="Profil" component={ProfileScreen} />
-      </Drawer.Navigator>
-    </NavigationContainer>
-  );
-}
+//   return (
+//     <NavigationContainer>
+//       <Drawer.Navigator>
+//         <Drawer.Screen name="Accueil" component={HomeScreen} />
+//         <Drawer.Screen name="Profil" component={ProfileScreen} />
+//       </Drawer.Navigator>
+//     </NavigationContainer>
+//   );
+// }
 
 
 
